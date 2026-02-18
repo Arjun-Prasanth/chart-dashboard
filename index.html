@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Excel Chart Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<h1>Excel Chart Generator</h1>
+
+<input type="file" id="fileInput">
+<select id="chartType">
+  <option value="bar">Bar</option>
+  <option value="line">Column</option>
+  <option value="pie">Pie</option>
+</select>
+
+<button onclick="generateChart()">Generate</button>
+<button onclick="downloadChart('png')">PNG</button>
+<button onclick="downloadChart('jpeg')">JPEG</button>
+
+<canvas id="chartCanvas"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
